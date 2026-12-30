@@ -5,31 +5,27 @@
 *{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Noto Serif SC","Songti SC",serif}a{color:inherit;text-decoration:none}
 .top{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,5vw,72px);border-bottom:1px solid var(--line);background:#faf7f0}
 .brand{font-size:23px;letter-spacing:.08em}.brand small{display:block;font:10px Arial,sans-serif;letter-spacing:.24em;color:var(--muted);margin-top:4px}
-.links{display:flex;gap:24px;font:12px Arial,sans-serif;color:var(--muted)}.links a:hover{color:var(--gold)}
-main{min-height:calc(100vh - 134px);padding:clamp(28px,6vh,64px) clamp(18px,6vw,90px) 55px}
-.head{max-width:1000px;margin:0 auto 34px;display:flex;justify-content:space-between;align-items:end;gap:20px}
+.links{display:flex;gap:24px;font:11px Arial,sans-serif;letter-spacing:.12em;color:var(--muted)}.links a:hover{color:var(--gold)}
+main{min-height:calc(100vh - 134px);padding:clamp(30px,6vh,62px) clamp(20px,7vw,100px) 70px}
+.head{max-width:980px;margin:0 auto 34px;display:flex;justify-content:space-between;align-items:end;gap:20px}
 .eyebrow{font:10px Arial,sans-serif;letter-spacing:.25em;color:var(--gold);text-transform:uppercase}
-h1{font-size:clamp(34px,4vw,50px);font-weight:400;margin:10px 0 0}.sub{font-size:13px;line-height:1.9;color:var(--muted)}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,3vw,34px);max-width:1000px;margin:auto}
-.catcard{display:grid;grid-template-columns:minmax(125px,.92fr) 1fr;gap:clamp(12px,2vw,22px);align-items:center;padding:15px;border:1px solid var(--line);background:#fffdf8d9;text-align:left;min-width:0;transition:transform .25s,box-shadow .25s}
-.catcard:hover{transform:translateY(-4px);box-shadow:0 14px 36px #55402b12}
-.photo{height:clamp(190px,29vw,310px);overflow:hidden;background:#eee4d9}
-.photo img{width:100%;height:100%;object-fit:cover;display:block}
-.photo.cassie img{object-position:center 22%}
-.info{padding:8px 8px 8px 0}.index{font:10px Arial,sans-serif;letter-spacing:.2em;color:var(--gold)}
-h2{font-size:clamp(22px,2.5vw,30px);font-weight:400;margin:10px 0 8px}
+h1{font-size:clamp(36px,4vw,52px);font-weight:400;margin:12px 0 0}.sub{font-size:13px;color:var(--muted);line-height:1.8}
+.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,4vw,54px);max-width:980px;width:100%;margin:auto}
+.catcard{display:grid;grid-template-columns:minmax(120px,.9fr) 1fr;gap:20px;align-items:center;border:1px solid var(--line);background:#fffdf8a8;padding:14px;text-align:left;transition:.25s;min-width:0}
+.catcard:hover{transform:translateY(-4px);box-shadow:0 12px 35px #55402b12}
+.catcard img{width:100%;height:clamp(180px,28vh,290px);object-fit:cover;display:block}
+.catcard img.cassie{object-position:center 22%}
+.catcard h2{font-size:24px;font-weight:400;margin:8px 0}
+.catcard .more{font:10px Arial,sans-serif;letter-spacing:.15em;color:var(--gold);margin-top:24px}
 .desc{font-size:12px;line-height:1.9;color:var(--muted)}
-.rule{height:1px;background:var(--line);margin:16px 0 12px}
-.facts{display:grid;gap:8px}.fact{display:flex;justify-content:space-between;gap:8px;font-size:11px}.fact span:first-child{color:#a28d7c}.fact span:last-child{text-align:right}
-.more{font:10px Arial,sans-serif;letter-spacing:.16em;color:var(--gold);margin-top:20px}
-.footnote{max-width:1000px;margin:28px auto 0;text-align:center;font-size:12px;color:var(--muted);line-height:1.9}
+.footnote{max-width:980px;margin:34px auto 0;text-align:center;font-size:12px;color:var(--muted);line-height:1.9}
 footer{padding:22px;text-align:center;border-top:1px solid var(--line);font:10px Arial,sans-serif;letter-spacing:.08em;color:var(--muted);background:#faf7f0}
-@media(max-width:760px){.top{height:auto;min-height:64px;padding:12px 16px;gap:12px}.brand{font-size:20px}.links{gap:11px;font-size:10px;flex-wrap:wrap;justify-content:flex-end}.head{display:block;margin-bottom:22px}.head .sub{margin-top:10px}.cards{grid-template-columns:1fr;max-width:520px;gap:13px}.catcard{grid-template-columns: minmax(112px,.85fr) 1fr;padding:10px;gap:13px}.photo{height:185px}.info{padding-right:3px}h2{font-size:23px;margin:7px 0}.desc{font-size:11px}.rule{margin:10px 0}.facts{gap:6px}.fact{font-size:10px}.more{margin-top:12px;font-size:9px}main{padding:30px 16px 38px}}
+@media(max-width:700px){.top{height:auto;min-height:64px;padding:12px 16px;gap:12px}.brand{font-size:20px}.links{gap:10px;font-size:9px;flex-wrap:wrap;justify-content:flex-end}main{padding:30px 16px 42px}.head{display:block;margin-bottom:24px}.head .sub{margin-top:10px}.cats{grid-template-columns:1fr;gap:13px;max-width:500px}.catcard{grid-template-columns:minmax(112px,.9fr) 1fr;gap:14px;padding:10px}.catcard img{height:clamp(165px,48vw,220px)}.catcard h2{font-size:22px}.catcard .more{margin-top:18px;font-size:9px}.footnote{margin-top:25px}}
 </style></head><body>
 <header class="top"><a class="brand" href="index.html">Paw Maison<small>PAWS · LOVE · HOME</small></a><nav class="links"><a href="index.html">首页</a><a href="cats.html">种猫档案</a><a href="available.html">在售萌宠</a><a href="contact.html">联系我们</a></nav></header>
-<main><div class="head"><div><div class="eyebrow">OUR CATS · PAW MAISON</div><h1>种猫档案</h1></div><div class="sub">认识陪伴 Paw Maison 的猫咪<br>每一份独特个性，都值得被温柔记录。</div></div>
-<div class="cards">
-<article class="catcard"><div class="photo cassie"><img src="紫金.jpg" alt="Cassie 长毛紫金渐层"></div><div class="info"><div class="index">QUEEN · 01</div><h2>Cassie</h2><div class="desc">长毛紫金渐层<br>Paw Maison 的猫咪家庭成员。</div><div class="rule"></div><div class="facts"><div class="fact"><span>毛色</span><span>紫金渐层</span></div><div class="fact"><span>毛长</span><span>长毛</span></div><div class="fact"><span>性别</span><span>妹妹</span></div><div class="fact"><span>出生日期</span><span>2026.06.17</span></div></div><div class="more">CAT PROFILE　✧</div></div></article>
-<article class="catcard"><div class="photo"><img src="金渐层.jpg" alt="Lil'lion 长毛金渐层"></div><div class="info"><div class="index">QUEEN · 02</div><h2>Lil'lion</h2><div class="desc">长毛金渐层<br>关于她的日常与成长，我们会在这里慢慢记录。</div><div class="rule"></div><div class="facts"><div class="fact"><span>毛色</span><span>金渐层</span></div><div class="fact"><span>毛长</span><span>长毛</span></div><div class="fact"><span>性别</span><span>妹妹</span></div><div class="fact"><span>年龄</span><span>一岁半左右</span></div></div><div class="more">CAT PROFILE　✧</div></div></article>
+<main><div class="head"><div><div class="eyebrow">OUR CATS</div><h1>种猫档案</h1></div><div class="sub">认识陪伴 Paw Maison 的猫咪<br>点击卡片，了解她们的日常。</div></div>
+<div class="cats">
+<article class="catcard"><img class="cassie" src="紫金.jpg" alt="Cassie"><div><div class="eyebrow">QUEEN · 01</div><h2>Cassie</h2><div class="desc">长毛紫金渐层<br>妹妹 · 2026.06.17</div><div class="more">VIEW PROFILE　↗</div></div></article>
+<article class="catcard"><img src="金渐层.jpg" alt="Lil'lion"><div><div class="eyebrow">QUEEN · 02</div><h2>Lil'lion</h2><div class="desc">长毛金渐层<br>妹妹 · 一岁半左右</div><div class="more">VIEW PROFILE　↗</div></div></article>
 </div><div class="footnote">每一只猫咪，都是独一无二的相遇。<br>我们会持续更新猫咪的成长照片、性格特点与生活记录。</div></main>
 <footer>© 2026 PAW MAISON · A LITTLE HOME FULL OF LOVE</footer></body></html>
